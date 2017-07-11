@@ -1,12 +1,14 @@
 Welcome to the youbot-thesis wiki!
 
-This project was related to my Automation engineering B.Sc dissertation. For more information about I advise you to read my thesis. Here just how to set/up the environment.
+This project was related to my Automation engineering B.Sc dissertation. For more information about I advise you to read my thesis. Here just how to set-up the environment.
 
 # Set-up
 
-To provide code relocation and re-usability, in this passage is presented how to properly set-up the system so everyone that would like to improve it and/or add new features is facilitated on the installation procedure. This part of the thesis is designed also for people that do not have experiences with robotics, every time a program is mentioned the footnote describes the link to follow. I suggest an intensive and careful read of the documents and links.\\\\
-As pointed above the Linux distribution used is Ubuntu 14.04.5 LTS\cite{ubuntults}  in couple with ROS Indigo\cite{indigoguide}. Toward the system set up I suggest downloading packages from the GitHub repository\cite{repository} of the thesis project, only after having created the environment as explained in the following paragraph.\\\\
-First step, after the download and installation of Ubuntu and ROS Indigo, is to follow the instructions in \code{tutorial\_vrep\_youbot\_ros.pdf} file, this file accompanies you through the process of V-REP installation along all the packages needed for a working YouBot environment. With the steps in the guide you will be able to create a ROS workspace, all the code downloaded from the repository than must be located into \code{/src} folder.\\\\
+To provide code relocation and re-usability, in this passage is presented how to properly set-up the system so everyone that would like to improve it and/or add new features is facilitated on the installation procedure. This part of the thesis is designed also for people that do not have experiences with robotics. I suggest an intensive and careful read of the documents and links.
+
+As pointed above the Linux distribution used is Ubuntu 14.04.5 LTSin couple with ROS Indigo. Toward the system set up I suggest downloading packages from the GitHub repository of the thesis project, only after having created the environment as explained in the following paragraph.
+
+First step, after the download and installation of Ubuntu and ROS Indigo, is to follow the instructions in 'tutorial_vrep_youbot_ros.pdf' file, this file accompanies you through the process of V-REP installation along all the packages needed for a working YouBot environment. With the steps in the guide you will be able to create a ROS workspace, all the code downloaded from the repository than must be located into \code{/src} folder.\\\\
 Then after having downloaded all the packages that are in the master folder of the GitHub repository to be able to compile the environment you must obtain \code{python-pip}\cite{pythonpip}, \code{imutils}\cite{imutils}, \code{open-cv}\cite{opencvinstall}, \code{e-band local planner}\cite{ebandlocalplanner}, \code{navigation stack}\cite{navigationstack} of ROS, \code{FlexBE App}\cite{flexbe}, \code{laser\_scan\_matcher}\cite{laserscanmatcher} and \code{cv\_bridge}\cite{cvbridge} . These tools can be obtained with the installation command of ROS:\\
 \begin{lstlisting}
 $ sudo apt-get install ros-indigo-[name of the package]
